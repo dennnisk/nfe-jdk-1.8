@@ -41,7 +41,7 @@
         <commons-lang3.version>3.18.0</commons-lang3.version>
         <simple-xml.version>2.7.1</simple-xml.version>
         <distribution.server>192.168.15.251:8888</distribution.server>
-		<httpclient5.version>5.6.5</httpclient5.version>
+		<httpclient5.version>5.4.2</httpclient5.version>
     </properties>
 
     <dependencies>
