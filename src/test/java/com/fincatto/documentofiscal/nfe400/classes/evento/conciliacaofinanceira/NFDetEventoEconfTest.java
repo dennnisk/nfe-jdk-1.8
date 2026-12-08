@@ -13,7 +13,7 @@ public class NFDetEventoEconfTest {
 
     @Test
     public void tamanhoMaximo20CampoVersaoAplicativo() {
-        Assertions.assertThrows(IllegalStateException.class, () -> new NFDetEventoEconf().setVersaoAplicativo("a".repeat(21)));
+        Assertions.assertThrows(IllegalStateException.class, () -> new NFDetEventoEconf().setVersaoAplicativo(org.apache.commons.lang3.StringUtils.repeat("a", 21)));
     }
 
     @Test

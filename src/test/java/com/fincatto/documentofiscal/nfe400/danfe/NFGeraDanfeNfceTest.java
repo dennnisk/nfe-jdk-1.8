@@ -332,7 +332,7 @@ class NFGeraDanfeNfceTest {
 
     private static String conteudoDaPagina(final byte[] pdf) throws Exception {
         try (final PDDocument documento = Loader.loadPDF(pdf); java.io.InputStream conteudo = documento.getPage(0).getContents()) {
-            return new String(conteudo.readAllBytes(), java.nio.charset.StandardCharsets.ISO_8859_1);
+            return new String(org.apache.pdfbox.io.IOUtils.toByteArray(conteudo), java.nio.charset.StandardCharsets.ISO_8859_1);
         }
     }
 

@@ -12,14 +12,14 @@ public class NFInfoEventoCancelamentoEconfTest {
 
     @Test
     public void tamanhoExato54CampoId() {
-        Assertions.assertThrows(IllegalStateException.class, () -> new NFInfoEventoCancelamentoEconf().setId("a".repeat(53)));
-        Assertions.assertThrows(IllegalStateException.class, () -> new NFInfoEventoCancelamentoEconf().setId("a".repeat(55)));
+        Assertions.assertThrows(IllegalStateException.class, () -> new NFInfoEventoCancelamentoEconf().setId(org.apache.commons.lang3.StringUtils.repeat("a", 53)));
+        Assertions.assertThrows(IllegalStateException.class, () -> new NFInfoEventoCancelamentoEconf().setId(org.apache.commons.lang3.StringUtils.repeat("a", 55)));
     }
 
     @Test
     public void tamanhoExato44CampoChave() {
-        Assertions.assertThrows(IllegalStateException.class, () -> new NFInfoEventoCancelamentoEconf().setChave("1".repeat(43)));
-        Assertions.assertThrows(IllegalStateException.class, () -> new NFInfoEventoCancelamentoEconf().setChave("1".repeat(45)));
+        Assertions.assertThrows(IllegalStateException.class, () -> new NFInfoEventoCancelamentoEconf().setChave(org.apache.commons.lang3.StringUtils.repeat("1", 43)));
+        Assertions.assertThrows(IllegalStateException.class, () -> new NFInfoEventoCancelamentoEconf().setChave(org.apache.commons.lang3.StringUtils.repeat("1", 45)));
     }
 
     @Test

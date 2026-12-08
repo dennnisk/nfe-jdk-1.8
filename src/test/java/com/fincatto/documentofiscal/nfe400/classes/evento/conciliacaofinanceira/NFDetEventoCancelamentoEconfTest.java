@@ -15,7 +15,7 @@ public class NFDetEventoCancelamentoEconfTest {
     @Test
     public void tamanhoMaximo20CampoVersaoAplicativo() {
         Assertions.assertThrows(IllegalStateException.class, () ->
-                new NFDetEventoCancelamentoEconf().setVersaoAplicativo("a".repeat(21)));
+                new NFDetEventoCancelamentoEconf().setVersaoAplicativo(org.apache.commons.lang3.StringUtils.repeat("a", 21)));
     }
 
     @Test
